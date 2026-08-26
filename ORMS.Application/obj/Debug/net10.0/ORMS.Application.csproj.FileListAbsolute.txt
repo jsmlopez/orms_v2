@@ -1,0 +1,15 @@
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\bin\Debug\net10.0\ORMS.Application.deps.json
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\bin\Debug\net10.0\ORMS.Application.dll
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\bin\Debug\net10.0\ORMS.Application.pdb
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\obj\Debug\net10.0\ORMS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\obj\Debug\net10.0\ORMS.Application.AssemblyInfoInputs.cache
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\obj\Debug\net10.0\ORMS.Application.AssemblyInfo.cs
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\obj\Debug\net10.0\ORMS.Application.csproj.CoreCompileInputs.cache
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\obj\Debug\net10.0\ORMS.Application.dll
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\obj\Debug\net10.0\refint\ORMS.Application.dll
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\obj\Debug\net10.0\ORMS.Application.pdb
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\obj\Debug\net10.0\ref\ORMS.Application.dll
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\bin\Debug\net10.0\ORMS.Domain.dll
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\bin\Debug\net10.0\ORMS.Domain.pdb
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\obj\Debug\net10.0\ORMS.Application.csproj.AssemblyReference.cache
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Application\obj\Debug\net10.0\ORMS.App.2636499A.Up2Date

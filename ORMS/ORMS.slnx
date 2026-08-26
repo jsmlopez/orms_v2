@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../ORMS.Application/ORMS.Application.csproj" />
+  <Project Path="../ORMS.Domain/ORMS.Domain.csproj" />
+  <Project Path="../ORMS.Infrastructure/ORMS.Infrastructure.csproj" />
+  <Project Path="ORMS.UI.csproj" />
+</Solution>

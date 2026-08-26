@@ -1,0 +1,92 @@
+{
+  "version": 3,
+  "targets": {
+    "net10.0": {
+      "ORMS.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/ORMS.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ORMS.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ORMS.Domain/1.0.0": {
+      "type": "project",
+      "path": "../ORMS.Domain/ORMS.Domain.csproj",
+      "msbuildProject": "../ORMS.Domain/ORMS.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net10.0": [
+      "ORMS.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\johns\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Application\\ORMS.Application.csproj",
+      "projectName": "ORMS.Application",
+      "projectPath": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Application\\ORMS.Application.csproj",
+      "packagesPath": "C:\\Users\\johns\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Application\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\johns\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net10.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net10.0": {
+          "targetAlias": "net10.0",
+          "projectReferences": {
+            "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Domain\\ORMS.Domain.csproj": {
+              "projectPath": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Domain\\ORMS.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "all"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net10.0": {
+        "targetAlias": "net10.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.316/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

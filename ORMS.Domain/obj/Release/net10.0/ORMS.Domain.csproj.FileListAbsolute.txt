@@ -1,0 +1,11 @@
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\bin\Release\net10.0\ORMS.Domain.deps.json
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\bin\Release\net10.0\ORMS.Domain.dll
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\bin\Release\net10.0\ORMS.Domain.pdb
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\obj\Release\net10.0\ORMS.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\obj\Release\net10.0\ORMS.Domain.AssemblyInfoInputs.cache
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\obj\Release\net10.0\ORMS.Domain.AssemblyInfo.cs
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\obj\Release\net10.0\ORMS.Domain.csproj.CoreCompileInputs.cache
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\obj\Release\net10.0\ORMS.Domain.dll
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\obj\Release\net10.0\refint\ORMS.Domain.dll
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\obj\Release\net10.0\ORMS.Domain.pdb
+C:\Users\johns\OneDrive\Desktop\orms v2\ORMS.Domain\obj\Release\net10.0\ref\ORMS.Domain.dll
