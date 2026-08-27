@@ -422,11 +422,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Infrastructure\\ORMS.Infrastructure.csproj",
+      "projectUniqueName": "C:\\Users\\johns\\OneDrive\\Desktop\\Repositories\\orms_v2\\ORMS.Infrastructure\\ORMS.Infrastructure.csproj",
       "projectName": "ORMS.Infrastructure",
-      "projectPath": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Infrastructure\\ORMS.Infrastructure.csproj",
+      "projectPath": "C:\\Users\\johns\\OneDrive\\Desktop\\Repositories\\orms_v2\\ORMS.Infrastructure\\ORMS.Infrastructure.csproj",
       "packagesPath": "C:\\Users\\johns\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Infrastructure\\obj\\",
+      "outputPath": "C:\\Users\\johns\\OneDrive\\Desktop\\Repositories\\orms_v2\\ORMS.Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\johns\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -444,8 +444,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Domain\\ORMS.Domain.csproj": {
-              "projectPath": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Domain\\ORMS.Domain.csproj"
+            "C:\\Users\\johns\\OneDrive\\Desktop\\Repositories\\orms_v2\\ORMS.Domain\\ORMS.Domain.csproj": {
+              "projectPath": "C:\\Users\\johns\\OneDrive\\Desktop\\Repositories\\orms_v2\\ORMS.Domain\\ORMS.Domain.csproj"
             }
           }
         }

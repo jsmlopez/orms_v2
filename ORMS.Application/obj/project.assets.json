@@ -32,11 +32,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Application\\ORMS.Application.csproj",
+      "projectUniqueName": "C:\\Users\\johns\\OneDrive\\Desktop\\Repositories\\orms_v2\\ORMS.Application\\ORMS.Application.csproj",
       "projectName": "ORMS.Application",
-      "projectPath": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Application\\ORMS.Application.csproj",
+      "projectPath": "C:\\Users\\johns\\OneDrive\\Desktop\\Repositories\\orms_v2\\ORMS.Application\\ORMS.Application.csproj",
       "packagesPath": "C:\\Users\\johns\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Application\\obj\\",
+      "outputPath": "C:\\Users\\johns\\OneDrive\\Desktop\\Repositories\\orms_v2\\ORMS.Application\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\johns\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -54,8 +54,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Domain\\ORMS.Domain.csproj": {
-              "projectPath": "C:\\Users\\johns\\OneDrive\\Desktop\\orms_v2\\ORMS.Domain\\ORMS.Domain.csproj"
+            "C:\\Users\\johns\\OneDrive\\Desktop\\Repositories\\orms_v2\\ORMS.Domain\\ORMS.Domain.csproj": {
+              "projectPath": "C:\\Users\\johns\\OneDrive\\Desktop\\Repositories\\orms_v2\\ORMS.Domain\\ORMS.Domain.csproj"
             }
           }
         }
